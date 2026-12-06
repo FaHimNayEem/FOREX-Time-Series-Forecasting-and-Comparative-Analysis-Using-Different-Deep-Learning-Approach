@@ -70,3 +70,6 @@ Hybrid recurrent architectures consistently outperformed standalone models acros
    ```
 3. Open the currency-pair Jupyter notebooks (e.g., `EUR_USD_15min.ipynb`, `GBP_USD_5min.ipynb`) in Jupyter Notebook or Google Colab and run cells sequentially.
 
+4. Note: Due to embedded training plots, individual notebooks exceed GitHub's inline preview limit—click "View raw" to download or open any notebook directly in Google Colab.
+
+
